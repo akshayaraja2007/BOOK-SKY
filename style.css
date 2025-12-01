@@ -1,0 +1,151 @@
+.heading {
+    width: auto;
+    background-color: lightslategray;
+    color: white;
+    padding: 20px;
+    padding-left: 40px;
+    font-size: 40px;
+    font-weight: bolder;
+    border-radius: 20px;
+
+}
+
+.container {
+    padding: 20px;
+    content: top;
+    
+}
+
+.bookone {
+    color: aliceblue;
+    padding: 15px;
+    width: 20%;
+    background-color: black;
+    border-radius: 30px;
+    text-align: center;
+display: inline-block;
+}
+
+.btndel {
+    border-radius: 30px;
+    border-width: 0;
+    background-color: blueviolet;
+    color: beige;
+    font-size: 20px;
+    padding: 10px;
+}
+
+#addbtn {
+    border-width: 0;
+    border-radius: 100%;
+    padding: 20px;
+    font-size: 40px;
+    background-color: darkblue;
+    color: aqua;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+}
+
+#popover {display: none;
+    background-color: black;
+    opacity: 0.4;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    z-index: 1;
+    top: 0px;
+    left: 0px;
+
+}
+
+#popup {display: none;
+    border-radius: 30px;
+    position: absolute;
+    width: 40%;
+    background-color: rgb(221, 46, 46);
+    z-index: 2;
+    top: 20%;
+    left: 20%;
+    padding: 40px;
+}
+
+#bname {
+    color: aqua;
+    padding: 10px;
+    background-color: transparent;
+    
+    width: 100%;
+    font-size: 20px;
+    margin: 5px;
+    border-width:0 ;
+    border-bottom-width:3px;
+    border-color: black
+
+}
+
+#bauthor {
+    color: aqua;
+    background-color: transparent;
+    border: none;
+    width: 100%;
+    font-size: 20px;
+    margin: 5px;
+    border-width:0 ;
+    border-bottom-width:3px;
+    border-color: black;
+    padding: 10px;
+    border-style: solid;
+
+}
+
+#des {
+    color: aqua;
+    background-color: transparent;
+    padding-bottom: 30px;
+    width: 100%;
+    font-size: 20px;
+    margin: 5px;
+    border-width: 2px;
+    border-color: black;
+
+
+}
+
+#bname::placeholder {
+    color: black;
+}
+
+#bauthor::placeholder {
+    color: black;
+}
+
+#des::placeholder {
+    color: black;
+}
+#bname:focus{
+    outline: 0;
+}
+#bauthor:focus{
+    outline: 0;
+}#des:focus{
+    outline: 0;
+}
+#badd{
+background-color: black;
+color: aqua;
+padding: 10px;
+border-radius: 30px;
+border-width: 0;
+font-size: 30px;
+margin: 10px;
+}
+#bcan{
+    background-color: black;
+    color: aqua;
+    padding: 10px;
+    border-radius: 30px;
+    border-width: 0;
+    font-size: 30px;
+    margin: 10px;
+    }
